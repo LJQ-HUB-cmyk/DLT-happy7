@@ -1,6 +1,6 @@
 name: Push Notification
 
-###on:##暂停
+on:
   push:
     branches:
       - master
